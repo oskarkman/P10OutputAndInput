@@ -15,11 +15,11 @@ console.log(averageNumbers(2, 6));
 
 
 // Welcome two strings
-function welcomePeople(firstName, lastName) {
+function welcome(firstName, lastName) {
   return "Welcome " + firstName + " " + lastName + "!";
 }
 
-console.log(welcomePeople("Ben", "Ting"));
+console.log(welcome("Ben", "Ting"));
 
 // Random number between 0 and 2
 function randomNumber() {
